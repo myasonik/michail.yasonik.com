@@ -2,3 +2,4 @@
 /slop/ti/*  https://server.taild55b45.ts.net:8443/:splat  200
 /slop/calibrate/*  https://server.taild55b45.ts.net:8443/calibrate/:splat  200
 /share/*  https://yasonik-share.netlify.app/share/:splat  200
+/slop/photos/*  https://yasonik-photos.netlify.app/slop/photos/:splat  200
